@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Smart Package Tracker</string>
+	<key>description</key>
+	<string>Find the carrier for a tracking number and open its tracking page.</string>
+	<key>bundleid</key>
+	<string>me.tianshilei.smarttracker</string>
+	<key>version</key>
+	<string>1.2.1</string>
+	<key>category</key>
+	<string>Tools</string>
+	<key>createdby</key>
+	<string>Shilei Tian</string>
+	<key>webaddress</key>
+	<string>https://github.com/shiltian/smarttracker-alfred</string>
+	<key>disabled</key>
+	<false/>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>uid</key>
+			<string>357DEDE7-EA96-4BD8-BC84-9382709D8EFD</string>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>version</key>
+			<integer>3</integer>
+			<key>config</key>
+			<dict>
+				<key>keyword</key>
+				<string>tk</string>
+				<key>withspace</key>
+				<true/>
+				<key>argumenttype</key>
+				<integer>0</integer>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>title</key>
+				<string>Track a package</string>
+				<key>subtext</key>
+				<string>Enter a tracking number</string>
+				<key>runningsubtext</key>
+				<string>Finding possible carriers…</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>script</key>
+				<string>exec /bin/zsh -f ./tracker.zsh "$@"</string>
+				<key>escaping</key>
+				<integer>127</integer>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuedelaycustom</key>
+				<integer>1</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<false/>
+			</dict>
+		</dict>
+		<dict>
+			<key>uid</key>
+			<string>9F772260-9707-42BA-B980-75862F6BBCA4</string>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>version</key>
+			<integer>0</integer>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string></string>
+				<key>utf8</key>
+				<true/>
+			</dict>
+		</dict>
+	</array>
+	<key>connections</key>
+	<dict>
+		<key>357DEDE7-EA96-4BD8-BC84-9382709D8EFD</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>9F772260-9707-42BA-B980-75862F6BBCA4</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>uidata</key>
+	<dict>
+		<key>357DEDE7-EA96-4BD8-BC84-9382709D8EFD</key>
+		<dict>
+			<key>xpos</key>
+			<integer>50</integer>
+			<key>ypos</key>
+			<integer>60</integer>
+		</dict>
+		<key>9F772260-9707-42BA-B980-75862F6BBCA4</key>
+		<dict>
+			<key>xpos</key>
+			<integer>290</integer>
+			<key>ypos</key>
+			<integer>60</integer>
+		</dict>
+	</dict>
+	<key>readme</key>
+	<string># Smart Package Tracker
+
+In Alfred, type `tk` followed by a space and a tracking number. Choose a carrier and press Return to open its tracking page. When several formats match, Alfred shows each candidate. Choose 17TRACK to have it look for the carrier.
+
+Add the carrier before the number for a direct lookup, such as `tk usps &lt;number&gt;` or `tk ups &lt;number&gt;`. Use `tk fedexscan &lt;barcode&gt;` for a FedEx label scan or `tk fic &lt;number&gt;` for FedEx International Connect.
+
+The search runs locally while you type. Pressing Return shares the tracking number with the site you choose.</string>
+	<key>userconfigurationconfig</key>
+	<array/>
+	<key>variablesdontexport</key>
+	<array/>
+</dict>
+</plist>

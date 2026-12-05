@@ -1,0 +1,18 @@
+# macOS metadata
+.DS_Store
+.AppleDouble/
+._*
+
+# Local editor settings and swap files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment files, logs, and temporary files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
